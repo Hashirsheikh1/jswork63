@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<script>
+  var manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+  document.write('<label for="brands">Select manufacturer: </label>');
+  document.write('<select id="brands" name="brands">');
+
+  for (var i = 0; i < manufacturers.length; i++) {
+    var m = manufacturers[i];
+    document.write('<option value="' + m.toLowerCase() + '">' + m + '</option>');
+  }
+
+  document.write('</select>');
+</script>
+</body>
+</html>
